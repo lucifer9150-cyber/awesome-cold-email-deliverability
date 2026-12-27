@@ -117,6 +117,7 @@ Written up on the site:
 - [Warmup: how long, and what to watch](https://senderops.github.io/awesome-cold-email-deliverability/warmup/)
 - [How many cold emails per mailbox per day](https://senderops.github.io/awesome-cold-email-deliverability/sending-limits/)
 - [Emails going to spam: what I check, in order](https://senderops.github.io/awesome-cold-email-deliverability/going-to-spam/)
+- [Outbound Email Pre-Flight Checklist](https://lucifer9150-cyber.github.io/outbound-email-preflight-checklist/) - Free pre-send checklist covering CSV hygiene, RFC 7505 Null MX, SPF/DMARC checks, and self-hosted n8n outbound guardrails.
 
 ## Disclosure
 
